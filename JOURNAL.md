@@ -16,3 +16,12 @@ Wired up LED and Photoresistor on old breadboard, used ESP32 for the logic (to r
 
   
 
+## 10/29/2025 - CAD'd, coded, and wired up my first prototype  
+
+I used OnShape to CAD up my sign in system. I included a row of holes and made three different types of keys as a prototype. I changed designs midway through, because it was bulky and also dimensioned wrong. Because I changed designs, I had to modify my key to be thinner, have bigger holes, and also a little bit smaller, because the previous key design's tolerances was way too small. To wire it, I used a breadboard and my school's old kit to wire all the photoresistors and LEDs up.
+
+![image](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NjU3NCwicHVyIjoiYmxvYl9pZCJ9fQ==--35e00c2786461dd596215a0764f26e4978e275fb/image.png)
+![Screenshot from 2025-10-29 17-16-29](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NjU3NSwicHVyIjoiYmxvYl9pZCJ9fQ==--0309535991d79275e2445ccaa6c9075be369ecdf/Screenshot%20from%202025-10-29%2017-16-29.png)![Screenshot from 2025-10-29 17-16-34](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NjU3NiwicHVyIjoiYmxvYl9pZCJ9fQ==--aee690b827f1e5d0a1e6365fdd0843a1d1f40208/Screenshot%20from%202025-10-29%2017-16-34.png)
+![image](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NjU3NywicHVyIjoiYmxvYl9pZCJ9fQ==--feb55e17cf26423b654e748297c1dfabaa9e3106/image.png)
+  
+
